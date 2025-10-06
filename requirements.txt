@@ -1,0 +1,5 @@
+blessings
+requests
+kubernetes
+prometheus-client
+influxdb
