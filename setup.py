@@ -7,7 +7,7 @@ setup(
     author="celesrenata",
     py_modules=["main", "system_metrics", "cluster", "monitoring", "visualization"],
     install_requires=[
-        "blessings",
+        "blessed",
         "requests",
         "kubernetes",
         "prometheus-client",

@@ -2,8 +2,8 @@ import time
 import sys
 import datetime
 try:
-    import blessings
-    term = blessings.Terminal()
+    import blessed
+    term = blessed.Terminal()
 except ImportError:
     class MockTerminal:
         def clear(self): return ""

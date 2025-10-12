@@ -1,7 +1,7 @@
 """
 ASCII art visualization engine for kixfetch
 """
-import blessings
+import blessed
 import time
 from datetime import datetime
 
@@ -9,7 +9,7 @@ class ASCIIVisualizer:
     """Class to create ASCII art visualizations of system metrics"""
     
     def __init__(self):
-        self.term = blessings.Terminal()
+        self.term = blessed.Terminal()
     
     def render_cluster_status(self, metrics):
         """Render ASCII art visualization of cluster status"""
